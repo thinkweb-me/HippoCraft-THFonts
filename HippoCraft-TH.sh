@@ -61,16 +61,19 @@ done
 
 # 1c. Download official NECTEC/SIPA fonts (freely distributable, Thai government set)
 #     Source: Google Fonts static (Sarabun = web-optimised TH Sarabun derivative)
+# GitHub raw URLs — stable, no hash rotation
 declare -A GF_FONTS=(
-    ['Sarabun-Regular.ttf']='https://fonts.gstatic.com/s/sarabun/v15/DtVmJx26TKEr37c9YHZJinI.ttf'
-    ['Sarabun-Bold.ttf']='https://fonts.gstatic.com/s/sarabun/v15/DtVhJx26TKEr37c9aAFJn3YE5Co.ttf'
-    ['Sarabun-Italic.ttf']='https://fonts.gstatic.com/s/sarabun/v15/DtVjJx26TKEr37c9YHZbinchkKo.ttf'
-    ['NotoSansThai-Regular.ttf']='https://fonts.gstatic.com/s/notosansthai/v25/iJWnBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcd1MKVQt_So_9CdU5RspzF-.ttf'
-    ['NotoSansThai-Bold.ttf']='https://fonts.gstatic.com/s/notosansthai/v25/iJWnBXeUZi_OHPqn4wq6hQ2_hbJ1xyN9wd43SofNWcd1MKVQt_So_9CdU5RtpzF-.ttf'
-    ['NotoSerifThai-Regular.ttf']='https://fonts.gstatic.com/s/notoserifthai/v20/k3kyo80MPvpLmixYH7euCwmkS9DohjX1-kRyiqyBqgscKC9yfRXLzs8c8bex.ttf'
-    ['Kanit-Regular.ttf']='https://fonts.gstatic.com/s/kanit/v15/nKKZ-Go6G5tXcoaS.ttf'
-    ['Kanit-Bold.ttf']='https://fonts.gstatic.com/s/kanit/v15/nKKS-Go6G5tXcraQI2GAdA.ttf'
-    ['Prompt-Regular.ttf']='https://fonts.gstatic.com/s/prompt/v10/-W__XJnvUD7dzB26Z9A.ttf'
+    ['Sarabun-Regular.ttf']='https://github.com/cadsondemak/sarabun/raw/main/fonts/static/Sarabun-Regular.ttf'
+    ['Sarabun-Bold.ttf']='https://github.com/cadsondemak/sarabun/raw/main/fonts/static/Sarabun-Bold.ttf'
+    ['Sarabun-Italic.ttf']='https://github.com/cadsondemak/sarabun/raw/main/fonts/static/Sarabun-Italic.ttf'
+    ['Sarabun-BoldItalic.ttf']='https://github.com/cadsondemak/sarabun/raw/main/fonts/static/Sarabun-BoldItalic.ttf'
+    ['Kanit-Regular.ttf']='https://github.com/cadsondemak/Kanit/raw/main/fonts/static/Kanit-Regular.ttf'
+    ['Kanit-Bold.ttf']='https://github.com/cadsondemak/Kanit/raw/main/fonts/static/Kanit-Bold.ttf'
+    ['Prompt-Regular.ttf']='https://github.com/cadsondemak/Prompt/raw/main/fonts/static/Prompt-Regular.ttf'
+    ['Prompt-Bold.ttf']='https://github.com/cadsondemak/Prompt/raw/main/fonts/static/Prompt-Bold.ttf'
+    ['NotoSansThai-Regular.ttf']='https://github.com/googlefonts/noto-fonts/raw/main/hinted/ttf/NotoSansThai/NotoSansThai-Regular.ttf'
+    ['NotoSansThai-Bold.ttf']='https://github.com/googlefonts/noto-fonts/raw/main/hinted/ttf/NotoSansThai/NotoSansThai-Bold.ttf'
+    ['NotoSerifThai-Regular.ttf']='https://github.com/googlefonts/noto-fonts/raw/main/hinted/ttf/NotoSerifThai/NotoSerifThai-Regular.ttf'
 )
 
 echo "  downloading Google Fonts Thai..."
